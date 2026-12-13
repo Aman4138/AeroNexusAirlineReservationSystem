@@ -1,0 +1,16 @@
+.git
+.github
+.runtime
+.cache
+.env
+.env.*
+data
+**/node_modules
+**/target
+**/dist
+**/*.log
+**/*.mv.db
+**/*.trace.db
+*.jar
+.vscode
+.idea
