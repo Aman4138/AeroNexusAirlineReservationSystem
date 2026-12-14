@@ -172,7 +172,7 @@ Use the same password when reconnecting to the existing volume. Stop the app and
 
 </details>
 
-## Verification
+
 
 The [Java suite](backend/src/test/java/com/aeronexus/ReservationTest.java) contains **12 tests**. It covers concurrency, authorization, expiry, fare validation, payment retries and refunds.
 
